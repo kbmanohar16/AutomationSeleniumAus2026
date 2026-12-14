@@ -21,7 +21,7 @@ driver.manage().window().maximize();
 
             System.out.println("Browser launched successfully");
 
-System.out.println("manya using github <--> on  Dec 14th 2026");
+System.out.println("manya using github  <-->  on  Dec 14th 2026");
 
         } finally {
                Thread.sleep(3000);
